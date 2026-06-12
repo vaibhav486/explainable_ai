@@ -1,0 +1,4 @@
+Benign
+PartOfAHorizontalPortScan
+DDoS
+Botnet

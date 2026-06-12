@@ -1,0 +1,7 @@
+Normal Traffic
+Port Scanning
+Web Attacks
+Brute Force
+DDoS
+Bots
+DoS
